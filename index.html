@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Memolog ✨</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="center-screen">
+    <div class="sticker home-card">
+      <h1>Welcome to Memolog 💌</h1>
+      <p>Share a link and collect your friends’ memories!</p>
+      <p>Logged in as: <strong><span id="usernameDisplay"></span></strong></p>
+      <button onclick="window.location.href='create.html'">Create My Book ✍️</button>
+      <button id="logoutBtn" style="background: #ccc; color: #333; margin-top: 0.5rem;">Logout</button>
+    </div>
+  </div>
+  
+  <script src="js/auth.js"></script>
+  <script>
+    // Display the username
+    document.getElementById("usernameDisplay").textContent = localStorage.getItem("username");
+
+    // Add logout functionality
+    document.getElementById("logoutBtn").onclick = () => {
+        localStorage.removeItem("username");
+        window.location.replace("login.html");
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Your Book ✍️</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Styling for the dynamically generated question input container */
+    #questionsContainer div {
+      background: #f7e6f0; /* Light pink background for question rows */
+      padding: 0.5rem;
+      border-radius: 0.75rem;
+      margin-bottom: 0.5rem !important;
+      border: 1px solid #FFB7B2;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+    }
+    #questionsContainer input {
+      border: none; /* Remove dashed border for embedded input */
+      background: transparent;
+      padding: 0;
+      margin-bottom: 0;
+      flex-grow: 1;
+      font-weight: 500;
+    }
+    #questionsContainer button {
+      background: #FFB7B2;
+      color: white;
+      padding: 0.1em 0.5em;
+      font-size: 0.8em;
+      border-radius: 50%;
+      margin-left: 0.5rem;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container sticker"> 
+    <h2>Setup Your Book ✍️</h2>
+    <input type="text" id="bookTitle" placeholder="Enter Book Title">
+    <h3>Questions</h3>
+    <div id="questionsContainer"></div>
+    <button id="addQuestionBtn">+ Add Question 📝</button>
+    <div class="actions">
+      <button id="previewBtn">Preview Book 📖</button>
+      <button id="dashboardBtn">Generate Link 🔗</button>
+    </div>
+  </div>
+
+  <div id="loadingScreen" class="loading-screen" style="display:none;">
+    <div class="loading-heart">✨</div>
+    <div class="loading-text">Getting things ready...</div>
+  </div>
+
+  <script src="js/create.js"></script>
+</body>
+</html>
