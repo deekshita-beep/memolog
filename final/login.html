@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Memolog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="center-screen login-screen">
+    <div class="sticker login-card">
+      <h1>Memolog Login</h1>
+      <input type="text" placeholder="Your Name" id="username">
+      <button id="loginBtn">Start Your Book ✨</button>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script>
+    document.getElementById("loginBtn").onclick = () => {
+      const usernameInput = document.getElementById("username").value.trim();
+      if (usernameInput) {
+        localStorage.setItem("username", usernameInput);
+        window.location.href = "index.html";
+      } else {
+        alert("Please enter your name to start!");
+      }
+    };
+  </script>
+</body>
+</html>
